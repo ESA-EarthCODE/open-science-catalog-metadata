@@ -63,7 +63,7 @@
     },
     {
       "rel": "via",
-      "href": "https://opensciencedata.esa.int/stac-browser/#/external/https://s3.waw4-1.cloudferro.com/EarthCODE/Catalogs/storm-data/catalog.json",
+      "href": "doi.org/10.57780/esa-7c530aa",
       "type": "application/json",
       "title": "Access"
     },
