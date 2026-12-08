@@ -1,0 +1,107 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "REGION_5_GMB",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -49.218750000000014,
+          -2.811371193331128
+        ],
+        [
+          -49.218750000000014,
+          5.61598581915534
+        ],
+        [
+          -54.84375000000001,
+          5.61598581915534
+        ],
+        [
+          -54.84375000000001,
+          -2.811371193331128
+        ],
+        [
+          -49.218750000000014,
+          -2.811371193331128
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -54.84375000000001,
+    -2.811371193331128,
+    -49.218750000000014,
+    5.61598581915534
+  ],
+  "properties": {
+    "title": "Estimated above-ground biomass density, Brazilian Amazon region 5",
+    "description": "Modeled above-ground biomass density in Mg/ha for study region 5.",
+    "start_datetime": "2019-01-01T00:00:00Z",
+    "end_datetime": "2024-12-31T23:59:59Z",
+    "proj:code": "EPSG:3857",
+    "proj:shape": [
+      1536,
+      1024
+    ],
+    "proj:bbox": [
+      -6105178.323193599,
+      -313086.06785608036,
+      -5479006.187481435,
+      626172.1357121654
+    ],
+    "proj:transform": [
+      611.49622628141,
+      0.0,
+      -6105178.323193599,
+      0.0,
+      -611.49622628141,
+      626172.1357121654
+    ],
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Open Science Catalogue"
+    },
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json",
+      "title": "Above-Ground Biomass Density in the Brazilian Amazon"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json",
+      "title": "Above-Ground Biomass Density in the Brazilian Amazon"
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "https://s3.waw4-1.cloudferro.com/EarthCODE/OSCAssets/s14science_amazonas/s14amazonas_region_gmb/REGION_5_GMB.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Estimated above-ground biomass density, Brazilian Amazon region 5",
+      "raster:bands": [
+        {
+          "nodata": 0.0,
+          "data_type": "float32",
+          "spatial_resolution": 611.49622628141,
+          "unit": "Mg/ha"
+        }
+      ],
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "sen4amazonas-regional-above-ground-biomass"
+}

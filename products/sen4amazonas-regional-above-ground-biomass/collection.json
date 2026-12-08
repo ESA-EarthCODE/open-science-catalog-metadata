@@ -1,0 +1,221 @@
+{
+  "sci:publications": [
+    {"doi": "10.83395/5hsv-rh69"}
+  ],
+  "sci:doi": "10.83395/sm54-z317",
+  "type": "Collection",
+  "id": "sen4amazonas-regional-above-ground-biomass",
+  "stac_version": "1.0.0",
+  "description": "\nThis collection contains five regional GeoTIFF maps of estimated above-ground biomass density in the Brazilian Amazon. Each valid pixel represents an estimate of above-ground biomass per hectare, expressed in megagrams per hectare (Mg/ha). For example, a pixel value of 180 represents an estimated 180 tonnes of above-ground biomass per hectare. Each file covers one study region, identified by the number in its filename (REGION_1_GMB.tif through REGION_5_GMB.tif).\n\nA Bayesian geostatistical model uses field-based biomass estimates from the Brazilian National Forest Inventory as its reference and biomass estimates from NASA GEDI Level 4A and ESA CCI Biomass as predictors. It allows the relationship between each satellite predictor and field-estimated biomass to vary across the landscape. At each prediction location, the notebook averages 250 model draws after converting them back to Mg/ha.\n",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Open Science Catalogue"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Products"
+    },
+    {
+      "rel": "related",
+      "href": "../../projects/s14scienceamazonas/collection.json",
+      "type": "application/json",
+      "title": "Project: Sentinel-1 for Science Amazonas"
+    },
+    {
+      "rel": "related",
+      "href": "../../workflows/sen4amazonas-regional-biomass-estimation/record.json",
+      "type": "application/json",
+      "title": "Workflow: Geostatistical Estimation of Above-Ground Biomass in the Brazilian Amazon"
+    },
+    {
+      "rel": "related",
+      "href": "../../eo-missions/sentinel-1/catalog.json",
+      "type": "application/json",
+      "title": "EO Mission: Sentinel-1"
+    },
+    {
+      "rel": "related",
+      "href": "../../variables/above-ground-biomass/catalog.json",
+      "type": "application/json",
+      "title": "Variable: Above-Ground Biomass"
+    },
+    {
+      "rel": "related",
+      "href": "../../themes/land/catalog.json",
+      "type": "application/json",
+      "title": "Theme: Land"
+    },
+    {
+      "rel": "via",
+      "href": "https://sen4ama.gisat.cz/story",
+      "title": "Documentation"
+    },
+    {
+      "rel": "example",
+      "href": "https://github.com/ESA-EarthCODE/data_access_examples/blob/main/sen4amazonas/biomass-access.ipynb",
+      "title": "Tutorial: Access to the data & usage",
+      "description": "A Python notebook demonstrating how to access and use the data",
+      "type": "application/x-ipynb+json",
+      "application:type": "jupyter-notebook",
+      "application:embedded": true,
+      "application:language": "Python"
+    },
+    {
+      "rel": "item",
+      "href": "./REGION_1_GMB.json",
+      "type": "application/json",
+      "title": "Estimated above-ground biomass density, Brazilian Amazon region 1"
+    },
+    {
+      "rel": "item",
+      "href": "./REGION_2_GMB.json",
+      "type": "application/json",
+      "title": "Estimated above-ground biomass density, Brazilian Amazon region 2"
+    },
+    {
+      "rel": "item",
+      "href": "./REGION_3_GMB.json",
+      "type": "application/json",
+      "title": "Estimated above-ground biomass density, Brazilian Amazon region 3"
+    },
+    {
+      "rel": "item",
+      "href": "./REGION_4_GMB.json",
+      "type": "application/json",
+      "title": "Estimated above-ground biomass density, Brazilian Amazon region 4"
+    },
+    {
+      "rel": "item",
+      "href": "./REGION_5_GMB.json",
+      "type": "application/json",
+      "title": "Estimated above-ground biomass density, Brazilian Amazon region 5"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/osc/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/themes/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "created": "2026-12-04T18:44:46.394691Z",
+  "updated": "2026-12-04T18:44:46.394691Z",
+  "osc:project": "s14scienceamazonas",
+  "osc:status": "completed",
+  "osc:region": "Brazil",
+  "osc:type": "product",
+  "osc:missions": [
+    "sentinel-1"
+  ],
+  "osc:variables": [
+    "above-ground-biomass"
+  ],
+  "themes": [
+    {
+      "scheme": "https://github.com/stac-extensions/osc#theme",
+      "concepts": [
+        {
+          "id": "land"
+        }
+      ]
+    }
+  ],
+  "title": "Above-Ground Biomass Density in the Brazilian Amazon",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -74.53125,
+          -12.554563528593683,
+          -49.218750000000014,
+          5.61598581915534
+        ],
+        [
+          -74.53125,
+          -12.554563528593683,
+          -66.09375,
+          -5.615985819155353
+        ],
+        [
+          -63.281249999999986,
+          -9.79567758282973,
+          -56.24999999999999,
+          -2.811371193331128
+        ],
+        [
+          -61.87499999999999,
+          -5.61598581915534,
+          -56.25,
+          0.0
+        ],
+        [
+          -63.281249999999986,
+          -2.811371193331128,
+          -57.65624999999999,
+          5.61598581915534
+        ],
+        [
+          -54.84375000000001,
+          -2.811371193331128,
+          -49.218750000000014,
+          5.61598581915534
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2019-01-01T00:00:00Z",
+          "2024-12-31T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "above-ground biomass",
+    "Brazilian Amazon",
+    "forest inventory",
+    "GEDI",
+    "ESA CCI Biomass"
+  ],
+  "providers": [
+    {
+      "name": "Dr. Neha Hunka",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0009-0006-3963-0933"
+    },
+    {
+      "name": "Sivasankar Arul",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0003-4130-0643"
+    }
+  ],
+  "fair:Findable_has_doi": true,
+  "fair:Findable_rich_metadata": true,
+  "fair:Findable_identifier": true,
+  "fair:Findable_stac_assets": true,
+  "fair:Findable_indexed": true,
+  "fair:Findable_indexed_approved_metadata": true,
+  "fair:Findable_indexed_approved_data": true,
+  "fair:Accessible_general": true,
+  "fair:Accessible_protocols": true,
+  "fair:Accessible_files": 1.0,
+  "fair:Interoperable_uses_formal_language": true,
+  "fair:Interoperable_controlled_vocabularies": true,
+  "fair:Interoperable_related_links": true,
+  "fair:Interoperable_has_documentation": true,
+  "fair:Reusable_rich_descriptions": true,
+  "fair:Reusable_has_license": true,
+  "fair:Reusable_workflow_exists": false,
+  "fair:Reusable_cloud_assets_rate": 1.0,
+  "fair:Reusable_has_visualisation": false,
+  "fair:Reusable_has_access_example": true
+}
