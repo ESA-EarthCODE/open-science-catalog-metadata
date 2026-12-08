@@ -28,6 +28,12 @@
     },
     {
       "rel": "related",
+      "href": "../../workflows/sen4amazonas-regional-biomass-estimation/record.json",
+      "type": "application/json",
+      "title": "Workflow: Geostatistical Estimation of Above-Ground Biomass in the Brazilian Amazon"
+    },
+    {
+      "rel": "related",
       "href": "../../eo-missions/sentinel-1/catalog.json",
       "type": "application/json",
       "title": "EO Mission: Sentinel-1"
@@ -107,7 +113,7 @@
       ]
     }
   ],
-  "title": "Above-ground biomass density in the Brazilian Amazon",
+  "title": "Above-Ground Biomass Density in the Brazilian Amazon",
   "extent": {
     "spatial": {
       "bbox": [
