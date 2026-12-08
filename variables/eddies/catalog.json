@@ -5,6 +5,11 @@
   "description": "Unit(s) of motion in a fluid medium (ocean) running contrary, usually circularly, to the main current.",
   "links": [
     {
+      "rel": "self",
+      "href": "https://esa-earthcode.github.io/open-science-catalog-metadata/variables/eddies/catalog.json",
+      "type": "application/json"
+    },
+    {
       "rel": "root",
       "href": "../../catalog.json",
       "type": "application/json",
@@ -29,15 +34,16 @@
       "title": "SWOT-BFNQG East Greenland Current"
     },
     {
-      "rel": "self",
-      "href": "https://esa-earthcode.github.io/open-science-catalog-metadata/variables/eddies/catalog.json",
-      "type": "application/json"
-    },
-    {
       "rel": "related",
       "href": "../../themes/oceans/catalog.json",
       "type": "application/json",
       "title": "Theme: Oceans"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/wide-swath-altimetry-for-eddy-reconstruction-dataset/collection.json",
+      "type": "application/json",
+      "title": "WATER eddie counts and temperature anomalies"
     }
   ],
   "stac_extensions": [

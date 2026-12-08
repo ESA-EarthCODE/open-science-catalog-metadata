@@ -32,6 +32,12 @@
       "href": "../../themes/oceans/catalog.json",
       "type": "application/json",
       "title": "Theme: Oceans"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/wide-swath-altimetry-for-eddy-reconstruction-dataset/collection.json",
+      "type": "application/json",
+      "title": "WATER eddie counts and temperature anomalies"
     }
   ],
   "stac_extensions": [

@@ -1310,6 +1310,12 @@
       "href": "./upperdyn/collection.json",
       "type": "application/json",
       "title": "Upper Ocean Dynamics (UpperDyn)"
+    },
+    {
+      "rel": "child",
+      "href": "./wide-swath-altimetry-for-eddy-reconstruction/collection.json",
+      "type": "application/json",
+      "title": "Wide-swath AlTimetry for Eddy Reconstruction (WATER)"
     }
   ],
   "updated": "2025-09-22T20:32:23.037110Z",
