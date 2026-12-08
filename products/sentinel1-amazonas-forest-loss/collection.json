@@ -9,6 +9,11 @@
   "description": "20x20m Deforestation datacube with a time frequency of 12/24 days. The dataset spans 2017 to 2024.",
   "links": [
     {
+      "rel": "visualisation",
+      "href": "https://sen4ama.gisat.cz/explorer?key=0539ed2f-193b-45c4-9d43-d3e40c44be82",
+      "title": "Sen4Amazonas Forest Loss Explorer"
+    },
+    {
       "rel": "root",
       "href": "../../catalog.json",
       "type": "application/json",
@@ -143,6 +148,6 @@
   "fair:Reusable_has_license": true,
   "fair:Reusable_workflow_exists": false,
   "fair:Reusable_cloud_assets_rate": 1.0,
-  "fair:Reusable_has_visualisation": false,
+  "fair:Reusable_has_visualisation": true,
   "fair:Reusable_has_access_example": false
 }
