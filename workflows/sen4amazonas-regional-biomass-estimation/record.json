@@ -11,7 +11,7 @@
         {"doi": "10.83395/bst3-4e12"}
     ],
     "sci:doi": "10.83395/89jy-r679",
-    "title": "Geostatistical estimation of above-ground biomass in the Brazilian Amazon",
+    "title": "Geostatistical Estimation of Above-Ground Biomass in the Brazilian Amazon",
     "description": "A Bayesian model maps above-ground biomass density in the Brazilian Amazon using forest inventory, GEDI and ESA CCI Biomass data.",
     "type": "workflow",
     "osc:project": "s14scienceamazonas",

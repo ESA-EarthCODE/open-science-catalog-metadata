@@ -28,6 +28,12 @@
     },
     {
       "rel": "related",
+      "href": "../../workflows/sen4amazonas-regional-biomass-estimation/record.json",
+      "type": "application/json",
+      "title": "Workflow: Geostatistical Estimation of Above-Ground Biomass in the Brazilian Amazon"
+    },
+    {
+      "rel": "related",
       "href": "../../eo-missions/sentinel-1/catalog.json",
       "type": "application/json",
       "title": "EO Mission: Sentinel-1"
@@ -48,6 +54,16 @@
       "rel": "via",
       "href": "https://sen4ama.gisat.cz/story",
       "title": "Documentation"
+    },
+    {
+      "rel": "example",
+      "href": "https://github.com/ESA-EarthCODE/data_access_examples/blob/main/sen4amazonas/biomass-access.ipynb",
+      "title": "Tutorial: Access to the data & usage",
+      "description": "A Python notebook demonstrating how to access and use the data",
+      "type": "application/x-ipynb+json",
+      "application:type": "jupyter-notebook",
+      "application:embedded": true,
+      "application:language": "Python"
     },
     {
       "rel": "item",
@@ -107,7 +123,7 @@
       ]
     }
   ],
-  "title": "Above-ground biomass density in the Brazilian Amazon",
+  "title": "Above-Ground Biomass Density in the Brazilian Amazon",
   "extent": {
     "spatial": {
       "bbox": [
@@ -181,5 +197,25 @@
       ],
       "url": "https://orcid.org/0000-0003-4130-0643"
     }
-  ]
+  ],
+  "fair:Findable_has_doi": true,
+  "fair:Findable_rich_metadata": true,
+  "fair:Findable_identifier": true,
+  "fair:Findable_stac_assets": true,
+  "fair:Findable_indexed": true,
+  "fair:Findable_indexed_approved_metadata": true,
+  "fair:Findable_indexed_approved_data": true,
+  "fair:Accessible_general": true,
+  "fair:Accessible_protocols": true,
+  "fair:Accessible_files": 1.0,
+  "fair:Interoperable_uses_formal_language": true,
+  "fair:Interoperable_controlled_vocabularies": true,
+  "fair:Interoperable_related_links": true,
+  "fair:Interoperable_has_documentation": true,
+  "fair:Reusable_rich_descriptions": true,
+  "fair:Reusable_has_license": true,
+  "fair:Reusable_workflow_exists": false,
+  "fair:Reusable_cloud_assets_rate": 1.0,
+  "fair:Reusable_has_visualisation": false,
+  "fair:Reusable_has_access_example": true
 }

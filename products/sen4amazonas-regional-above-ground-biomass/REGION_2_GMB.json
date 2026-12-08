@@ -76,13 +76,13 @@
       "rel": "collection",
       "href": "./collection.json",
       "type": "application/json",
-      "title": "Above-ground biomass density in the Brazilian Amazon"
+      "title": "Above-Ground Biomass Density in the Brazilian Amazon"
     },
     {
       "rel": "parent",
       "href": "./collection.json",
       "type": "application/json",
-      "title": "Above-ground biomass density in the Brazilian Amazon"
+      "title": "Above-Ground Biomass Density in the Brazilian Amazon"
     }
   ],
   "assets": {
