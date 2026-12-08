@@ -143,6 +143,12 @@
     },
     {
       "rel": "item",
+      "href": "./harp/record.json",
+      "type": "application/json",
+      "title": "HARP software"
+    },
+    {
+      "rel": "item",
       "href": "./sen4amazonas-regional-biomass-estimation/record.json",
       "type": "application/json",
       "title": "Geostatistical Estimation of Above-Ground Biomass in the Brazilian Amazon"
