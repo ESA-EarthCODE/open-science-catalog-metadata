@@ -3,9 +3,14 @@
   "type": "Feature",
   "geometry": null,
   "conformsTo": [
-    "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core"
+    "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
   ],
   "properties": {
+    "sci:publications": [
+        {"doi": "10.83395/4pbc-pc11"}
+    ],
+    "sci:doi": "10.83395/e8hy-nq25",
     "title": "Wide-swath AlTimetry for Eddy Reconstruction (WATER) workflow",
     "description": "WATER is an ESA funded project that studies the population of active eddies based on SWOT-enriched and conventional satellite altimetry. Active eddies are surface SLA pattern that include a colocalized SST environmental anomaly. This workflow links to the code used to generate the output dataset.",
     "type": "workflow",
