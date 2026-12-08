@@ -1,0 +1,285 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [],
+  "id": "wide-swath-altimetry-for-eddy-reconstruction-dataset-nadir-item",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          3599.0,
+          0.0
+        ],
+        [
+          3599.0,
+          1700.0
+        ],
+        [
+          0.0,
+          1700.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          3599.0,
+          0.0
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    0.0,
+    0.0,
+    3599.0,
+    1700.0
+  ],
+  "properties": {
+    "license": "cc-by-4.0",
+    "description": "",
+    "start_datetime": "2023-07-27T00:00:00Z",
+    "end_datetime": "2024-05-01T00:00:00Z",
+    "datetime": "2023-07-27T00:00:00Z"
+  },
+  "links": [
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json",
+      "title": "WATER eddie counts and temperature anomalies"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json",
+      "title": "WATER eddie counts and temperature anomalies"
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "https://s3.waw4-1.cloudferro.com/EarthCODE/OSCAssets/water-project/nadir_eddies.zarr/",
+      "type": "application/vnd+zarr",
+      "title": "Eddies and SST anomalies nadir",
+      "created": "2026-12-08T15:34:27.561937Z",
+      "cube:dimensions": {
+        "time": {
+          "extent": [
+            "2023-07-27T00:00:00Z",
+            "2024-05-01T00:00:00Z"
+          ],
+          "step": "P1DT0H0M0S",
+          "type": "temporal"
+        },
+        "x": {
+          "axis": "x",
+          "extent": [
+            0,
+            3599
+          ],
+          "step": 1,
+          "reference_system": {
+            "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+            "type": "GeographicCRS",
+            "name": "WGS 84",
+            "datum": {
+              "type": "GeodeticReferenceFrame",
+              "name": "World Geodetic System 1984",
+              "ellipsoid": {
+                "name": "WGS 84",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257223563
+              }
+            },
+            "coordinate_system": {
+              "subtype": "ellipsoidal",
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "abbreviation": "Lat",
+                  "direction": "north",
+                  "unit": "degree"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "abbreviation": "Lon",
+                  "direction": "east",
+                  "unit": "degree"
+                }
+              ]
+            },
+            "id": {
+              "authority": "EPSG",
+              "code": 4326
+            }
+          },
+          "type": "spatial"
+        },
+        "y": {
+          "axis": "y",
+          "extent": [
+            0,
+            1700
+          ],
+          "step": 1,
+          "reference_system": {
+            "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+            "type": "GeographicCRS",
+            "name": "WGS 84",
+            "datum": {
+              "type": "GeodeticReferenceFrame",
+              "name": "World Geodetic System 1984",
+              "ellipsoid": {
+                "name": "WGS 84",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257223563
+              }
+            },
+            "coordinate_system": {
+              "subtype": "ellipsoidal",
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "abbreviation": "Lat",
+                  "direction": "north",
+                  "unit": "degree"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "abbreviation": "Lon",
+                  "direction": "east",
+                  "unit": "degree"
+                }
+              ]
+            },
+            "id": {
+              "authority": "EPSG",
+              "code": 4326
+            }
+          },
+          "type": "spatial"
+        }
+      },
+      "cube:variables": {
+        "eddies": {
+          "type": "data",
+          "description": " eddy retained ",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "counts",
+          "attrs": {
+            "units": "counts",
+            "long_name": " eddy retained "
+          },
+          "shape": [
+            280,
+            1701,
+            3600
+          ],
+          "chunks": [
+            5,
+            1701,
+            3600
+          ]
+        },
+        "lat": {
+          "type": "data",
+          "description": " ",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "degrees_north",
+          "attrs": {
+            "units": "degrees_north",
+            "long_name": " "
+          },
+          "shape": [
+            280,
+            1701,
+            3600
+          ],
+          "chunks": [
+            5,
+            1701,
+            3600
+          ]
+        },
+        "lon": {
+          "type": "data",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "degrees_east",
+          "attrs": {
+            "units": "degrees_east"
+          },
+          "shape": [
+            280,
+            1701,
+            3600
+          ],
+          "chunks": [
+            5,
+            1701,
+            3600
+          ]
+        },
+        "sea-surface-temperature-anomaly": {
+          "type": "data",
+          "description": " eddy temperature anomaly ",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "degC",
+          "attrs": {
+            "units": "degC",
+            "long_name": " eddy temperature anomaly "
+          },
+          "shape": [
+            280,
+            1701,
+            3600
+          ],
+          "chunks": [
+            5,
+            1701,
+            3600
+          ]
+        },
+        "spatial_ref": {
+          "type": "auxiliary",
+          "dimensions": [],
+          "attrs": {
+            "crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+            "semi_major_axis": 6378137.0,
+            "semi_minor_axis": 6356752.314245179,
+            "inverse_flattening": 298.257223563,
+            "reference_ellipsoid_name": "WGS 84",
+            "longitude_of_prime_meridian": 0.0,
+            "prime_meridian_name": "Greenwich",
+            "geographic_crs_name": "WGS 84",
+            "horizontal_datum_name": "World Geodetic System 1984",
+            "grid_mapping_name": "latitude_longitude",
+            "spatial_ref": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]"
+          },
+          "shape": []
+        }
+      },
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "wide-swath-altimetry-for-eddy-reconstruction-dataset",
+  "title": "Zarr Store"
+}
