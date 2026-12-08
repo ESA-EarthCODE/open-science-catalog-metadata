@@ -57,7 +57,7 @@
     },
     {
       "rel": "example",
-      "href": "https://github.com/ESA-EarthCODE/data_access_examples/blob/main/s4amazonas/access.ipynb",
+      "href": "https://github.com/ESA-EarthCODE/data_access_examples/blob/main/sen4amazonas/biomass-access.ipynb",
       "title": "Tutorial: Access to the data & usage",
       "description": "A Python notebook demonstrating how to access and use the data",
       "type": "application/x-ipynb+json",
