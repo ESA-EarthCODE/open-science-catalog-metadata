@@ -72,5 +72,28 @@
       "type": "application/json",
       "title": "Theme: Oceans"
     }
+  ],
+  "providers": [
+    {
+      "name": "Andrea Cipollone",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0001-9590-0922"
+    },
+    {
+      "name": "Antonio Bonaduce",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0003-0191-1554"
+    },
+    {
+      "name": "Matteo Broccoli",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0001-9954-5497"
+    }
   ]
 }
