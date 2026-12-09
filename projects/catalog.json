@@ -1322,6 +1322,12 @@
       "href": "./wide-swath-altimetry-for-eddy-reconstruction/collection.json",
       "type": "application/json",
       "title": "Wide-swath AlTimetry for Eddy Reconstruction (WATER)"
+    },
+    {
+      "rel": "child",
+      "href": "./atmosphere-virtual-lab/collection.json",
+      "type": "application/json",
+      "title": "Atmosphere Virtual Lab"
     }
   ],
   "updated": "2025-09-22T20:32:23.037110Z",
