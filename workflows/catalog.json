@@ -152,6 +152,12 @@
       "href": "./sen4amazonas-regional-biomass-estimation/record.json",
       "type": "application/json",
       "title": "Geostatistical Estimation of Above-Ground Biomass in the Brazilian Amazon"
+    },
+    {
+      "rel": "item",
+      "href": "./water-project-workflow/record.json",
+      "type": "application/json",
+      "title": "Wide-swath AlTimetry for Eddy Reconstruction (WATER) workflow"
     }
   ],
   "updated": "2025-02-19T23:00:00.000000Z",

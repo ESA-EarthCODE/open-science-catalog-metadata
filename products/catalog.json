@@ -2276,6 +2276,12 @@
       "href": "./sen4amazonas-regional-above-ground-biomass/collection.json",
       "type": "application/json",
       "title": "Above-Ground Biomass Density in the Brazilian Amazon"
+    },
+    {
+      "rel": "child",
+      "href": "./wide-swath-altimetry-for-eddy-reconstruction-dataset/collection.json",
+      "type": "application/json",
+      "title": "WATER eddie counts and temperature anomalies"
     }
   ],
   "updated": "2024-09-12T20:32:22.975110Z",

@@ -1,0 +1,104 @@
+{
+  "id": "water-project-workflow",
+  "type": "Feature",
+  "geometry": null,
+  "conformsTo": [
+    "http://www.opengis.net/spec/ogcapi-records-1/1.0/req/record-core",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "properties": {
+    "sci:publications": [
+        {"doi": "10.83395/4pbc-pc11"}
+    ],
+    "sci:doi": "10.83395/e8hy-nq25",
+    "title": "Wide-swath AlTimetry for Eddy Reconstruction (WATER) workflow",
+    "description": "WATER is an ESA funded project that studies the population of active eddies based on SWOT-enriched and conventional satellite altimetry. Active eddies are surface SLA pattern that include a colocalized SST environmental anomaly. This workflow links to the code used to generate the output dataset.",
+    "type": "workflow",
+    "osc:project": "wide-swath-altimetry-for-eddy-reconstruction",
+    "osc:status": "completed",
+    "formats": [
+      {
+        "name": "netcdf64"
+      },
+      {
+        "name": ".dat"
+      }
+    ],
+    "updated": "2026-12-08T15:54:30Z",
+    "created": "2026-12-08T15:54:30Z",
+    "keywords": [
+      "R",
+      "eddies",
+      "temperature anomaly",
+      "ocean"
+    ],
+    "license": "GPL-3.0-or-later",
+    "version": "1",
+    "themes": [
+      {
+        "scheme": "https://github.com/stac-extensions/osc#theme",
+        "concepts": [
+          {
+            "id": "oceans"
+          }
+        ]
+      }
+    ]
+  },
+  "linkTemplates": [],
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Open Science Catalogue"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Workflows"
+    },
+    {
+      "rel": "related",
+      "href": "../../projects/wide-swath-altimetry-for-eddy-reconstruction/collection.json",
+      "type": "application/json",
+      "title": "Project: Wide-swath AlTimetry for Eddy Reconstruction (WATER)"
+    },
+    {
+      "rel": "git",
+      "href": "https://github.com/andcipollonecmcc/Eddy_Detection_Water",
+      "type": "application/json",
+      "title": "Git source repository"
+    },
+    {
+      "rel": "related",
+      "href": "../../themes/oceans/catalog.json",
+      "type": "application/json",
+      "title": "Theme: Oceans"
+    }
+  ],
+  "providers": [
+    {
+      "name": "Andrea Cipollone",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0001-9590-0922"
+    },
+    {
+      "name": "Antonio Bonaduce",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0003-0191-1554"
+    },
+    {
+      "name": "Matteo Broccoli",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0001-9954-5497"
+    }
+  ]
+}
