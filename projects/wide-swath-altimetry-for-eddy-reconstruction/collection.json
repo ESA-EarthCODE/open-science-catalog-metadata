@@ -1,0 +1,103 @@
+{
+  "type": "Collection",
+  "id": "wide-swath-altimetry-for-eddy-reconstruction",
+  "stac_version": "1.0.0",
+  "description": "WATER is an ESA funded project that studies the population of active eddies based on SWOT-enriched and conventional satellite altimetry. Active eddies are surface SLA pattern that include a colocalized SST environmental anomaly",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Open Science Catalogue"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Projects"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.cmcc.it/projects/esa_water-wide-swath-altimetry-for-eddy-reconstruction",
+      "title": "Website"
+    },
+    {
+      "rel": "related",
+      "href": "../../themes/oceans/catalog.json",
+      "type": "application/json",
+      "title": "Theme: Oceans"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/wide-swath-altimetry-for-eddy-reconstruction-dataset/collection.json",
+      "type": "application/json",
+      "title": "WATER eddie counts and temperature anomalies"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/osc/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/themes/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/contacts/v0.1.1/schema.json"
+  ],
+  "created": "2026-12-08T15:25:43.827599Z",
+  "updated": "2026-12-08T15:25:43.827599Z",
+  "osc:status": "completed",
+  "osc:type": "project",
+  "themes": [
+    {
+      "scheme": "https://github.com/stac-extensions/osc#theme",
+      "concepts": [
+        {
+          "id": "oceans"
+        }
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "name": "Marie-Helene Rio",
+      "roles": [
+        "technical_officer"
+      ],
+      "emails": [
+        {
+          "value": "Marie-Helene.RIO@esa.int"
+        }
+      ]
+    },
+    {
+      "name": "CMCC Foundation",
+      "roles": [
+        "consortium_member"
+      ]
+    },
+    {
+      "name": "NERSC",
+      "roles": [
+        "consortium_member"
+      ]
+    }
+  ],
+  "title": "Wide-swath AlTimetry for Eddy Reconstruction (WATER)",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -180.0,
+          -90.0,
+          180.0,
+          90.0
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2025-03-01T00:00:00Z",
+          "2026-09-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0"
+}
