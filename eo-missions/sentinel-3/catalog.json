@@ -544,6 +544,18 @@
       "title": "Sentinel-3 AMPLI Ice Sheet Elevation"
     },
     {
+      "rel": "child",
+      "href": "../../products/eo4flood-river-discharge/collection.json",
+      "type": "application/json",
+      "title": "EO4FLOOD River Discharge Products"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/eo4flood-water-level/collection.json",
+      "type": "application/json", 
+      "title": "EO4FLOOD Water Level Products"
+    },
+    {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
@@ -608,6 +620,18 @@
       "href": "../../products/morlenn_mld/collection.json",
       "type": "application/json",
       "title": "Morlenn Mixed Layer Properties"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/so-simba-mms-of-snow-depth-on-sea-ice-and-sea-ice-volume/collection.json",
+      "type": "application/json",
+      "title": "SO-SIMBA Merged Multi Sensor of Snow Depth on Sea Ice and Sea Ice Volume (Antarctic sea ice)"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/so-simba-mms-of-sea-ice-thickness-and-sea-ice-volume/collection.json",
+      "type": "application/json",
+      "title": "SO-SIMBA Merged Multi Sensor of Sea Ice Thickness and Sea Ice Volume (Antarctic sea ice)"
     }
   ],
   "updated": "2024-08-27T17:27:42.174831Z",

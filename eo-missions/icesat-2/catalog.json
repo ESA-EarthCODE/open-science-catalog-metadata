@@ -22,6 +22,18 @@
       "title": "Description"
     },
     {
+      "rel": "child",
+      "href": "../../products/eo4flood-river-discharge/collection.json",
+      "type": "application/json",
+      "title": "EO4FLOOD River Discharge Products"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/eo4flood-water-level/collection.json",
+      "type": "application/json", 
+      "title": "EO4FLOOD Water Level Products"
+    },
+    {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
@@ -32,6 +44,12 @@
       "href": "../../products/glambie-dataset/collection.json",
       "type": "application/json",
       "title": "Glacier Mass Balance Intercomparison Exercise (GlaMBIE) Dataset"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/so-simba-mms-of-snow-depth-on-sea-ice-and-sea-ice-volume/collection.json",
+      "type": "application/json",
+      "title": "SO-SIMBA Merged Multi Sensor of Snow Depth on Sea Ice and Sea Ice Volume (Antarctic sea ice)"
     }
   ],
   "updated": "2024-08-27T17:27:42.173831Z",

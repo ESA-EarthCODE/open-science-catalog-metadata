@@ -28,6 +28,18 @@
       "title": "SWOT-BFNQG East Greenland Current"
     },
     {
+      "rel": "child",
+      "href": "../../products/eo4flood-river-discharge/collection.json",
+      "type": "application/json",
+      "title": "EO4FLOOD River Discharge Products"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/eo4flood-water-level/collection.json",
+      "type": "application/json", 
+      "title": "EO4FLOOD Water Level Products"
+    },
+    {
       "rel": "parent",
       "href": "../catalog.json",
       "type": "application/json",
@@ -38,6 +50,12 @@
       "href": "../../products/coastdyn-adt-rep-2d-dataset/collection.json",
       "type": "application/json",
       "title": "ESA COASTDyn - European Seas Gridded MIOST L4 Sea Surface Heights And Derived Variables"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/wide-swath-altimetry-for-eddy-reconstruction-dataset/collection.json",
+      "type": "application/json",
+      "title": "WATER eddie counts and temperature anomalies"
     }
   ],
   "updated": "2025-11-11T11:27:42.174831Z",
