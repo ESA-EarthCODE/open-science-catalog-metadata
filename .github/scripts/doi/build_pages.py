@@ -3,6 +3,7 @@ import json
 import glob
 import subprocess
 import shutil
+from datetime import datetime, timezone
 from typing import List, Dict, Any, Optional, Tuple
 
 def get_tags_for_item(stac_id: str, stac_type: str) -> List[Tuple[int, str, str]]:
@@ -302,6 +303,62 @@ def copy_file(src_file: str, dest_dir: str):
         os.makedirs(os.path.dirname(dest_file), exist_ok=True)
         shutil.copy(src_file, dest_file)
 
+def get_catalogs_last_commit_dates() -> Dict[str, str]:
+    """Returns a dictionary mapping catalog file paths to their last commit date in RFC 3339 UTC."""
+    dates: Dict[str, str] = {}
+    try:
+        out = subprocess.check_output(
+            ["git", "log", "--format=COMMIT:%ct", "--name-only", "--", "*catalog.json"],
+            stderr=subprocess.DEVNULL
+        ).decode("utf-8")
+        current_ts = None
+        for line in out.splitlines():
+            if line.startswith("COMMIT:"):
+                current_ts = line.split(":", 1)[1].strip()
+            elif line.strip() and current_ts:
+                fn = line.strip().replace("\\", "/")
+                if fn not in dates:
+                    try:
+                        ts = int(current_ts)
+                        dt = datetime.fromtimestamp(ts, tz=timezone.utc)
+                        dates[fn] = dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+                    except Exception:
+                        pass
+    except Exception:
+        pass
+    return dates
+
+def sort_and_update_catalogs(dist_dir: str):
+    """
+    Sorts the links array attribute in top-level catalogs and subcatalogs descending alphabetically by title,
+    and updates or adds the 'updated' attribute in the JSON root using the last commit date for each catalog file.
+    """
+    commit_dates = get_catalogs_last_commit_dates()
+    pattern = os.path.join(dist_dir, "**", "catalog.json")
+    for cat_path in sorted(glob.glob(pattern, recursive=True)):
+        if not os.path.isfile(cat_path):
+            continue
+        data = safe_load_json(cat_path)
+        if not data:
+            continue
+        
+        src_rel_path = os.path.relpath(cat_path, dist_dir).replace("\\", "/")
+        is_root = (src_rel_path == "catalog.json")
+
+        # Sort links descending alphabetically for top-level catalogs and subcatalogs (excluding root catalog)
+        if not is_root:
+            links = data.get("links")
+            if isinstance(links, list):
+                links.sort(key=lambda link: str(link.get("title") or "").casefold(), reverse=True)
+
+        # Replace or add the date of the last commit for that specific file in the JSON root
+        last_commit_date = commit_dates.get(src_rel_path)
+        if last_commit_date:
+            data["updated"] = last_commit_date
+
+        with open(cat_path, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+
 def main():
     dist_dir = "dist"
     if os.path.exists(dist_dir):
@@ -327,6 +384,10 @@ def main():
     for file_path in files:
         print(f"Processing versioned tags for {file_path}...")
         build_versioned_files(file_path, dist_dir)
+
+    # 5. Sort links and update timestamps in catalogs
+    print("Sorting links and updating timestamps in catalogs...")
+    sort_and_update_catalogs(dist_dir)
 
     print(f"Build complete. Files in {dist_dir}/")
 
