@@ -508,6 +508,30 @@
     },
     {
       "rel": "child",
+      "href": "../../products/agricemdsitaly/collection.json",
+      "type": "application/json",
+      "title": "AgriCEM_DS_Italy"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/agricemdspoland/collection.json",
+      "type": "application/json",
+      "title": "AgriCEM_DS_Poland"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/agricemdsscenario/collection.json",
+      "type": "application/json",
+      "title": "AgriCEM_DS_Scenario"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/agricemdsscenariocloud/collection.json",
+      "type": "application/json",
+      "title": "AgriCEM_DS_Scenario_Cloud"
+    },
+    {
+      "rel": "child",
       "href": "../../products/sen4amazonas-regional-above-ground-biomass/collection.json",
       "type": "application/json",
       "title": "Above-Ground Biomass Density in the Brazilian Amazon"
