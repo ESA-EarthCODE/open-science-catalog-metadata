@@ -40,6 +40,8 @@ On every push to `main`, the system builds a versioned static site in the `dist/
 - **Canonical File (`collection.json`)**: Contains links to all versions (`has-version`), the latest versioned snapshot (`latest-version`), and the DataCite history (`version-history`).
 - **Versioned Files (`collection_vN.json`)**: Contain links to the canonical root (`is-version-of`), predecessor/successor versions, and DataCite metadata.
 - **Recursive Item Versioning:** Associated local STAC Items are snapshotted at the corresponding tag and linked from the versioned collection.
+- **Top-Level Catalogs and Subcatalogs (`catalog.json`)**: Links in top-level catalogs and subcatalogs are sorted descending alphabetically by the link `title` attribute.
+- **Commit Timestamp Refresh (`updated`)**: The `updated` timestamp in the JSON root of each catalog is replaced or added using the date of the last Git commit for that specific file.
 
 ## DataCite Metadata Mapping
 
