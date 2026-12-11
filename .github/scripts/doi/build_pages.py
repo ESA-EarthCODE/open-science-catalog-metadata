@@ -330,7 +330,7 @@ def get_catalogs_last_commit_dates() -> Dict[str, str]:
 
 def sort_and_update_catalogs(dist_dir: str):
     """
-    Sorts the links array attribute in top-level catalogs and subcatalogs descending alphabetically by title,
+    Sorts the links array attribute in top-level catalogs and subcatalogs ascending alphabetically by title,
     and updates or adds the 'updated' attribute in the JSON root using the last commit date for each catalog file.
     """
     commit_dates = get_catalogs_last_commit_dates()
@@ -345,11 +345,11 @@ def sort_and_update_catalogs(dist_dir: str):
         src_rel_path = os.path.relpath(cat_path, dist_dir).replace("\\", "/")
         is_root = (src_rel_path == "catalog.json")
 
-        # Sort links descending alphabetically for top-level catalogs and subcatalogs (excluding root catalog)
+        # Sort links ascending alphabetically for top-level catalogs and subcatalogs (excluding root catalog)
         if not is_root:
             links = data.get("links")
             if isinstance(links, list):
-                links.sort(key=lambda link: str(link.get("title") or "").casefold(), reverse=True)
+                links.sort(key=lambda link: str(link.get("title") or "").casefold())
 
         # Replace or add the date of the last commit for that specific file in the JSON root
         last_commit_date = commit_dates.get(src_rel_path)
