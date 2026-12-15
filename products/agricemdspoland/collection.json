@@ -93,5 +93,46 @@
         }
       ]
     }
+  ],
+  "providers" : [
+     {
+      "name": "Marco Spagnolli",
+      "description": "OHB System AG",
+      "roles": [
+        "producer"
+      ]
+    },
+    {
+      "name": "Egor Prikaziuk",
+      "description": "University of Twente",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0002-7331-7004"
+    },
+    {
+      "name": "Theres Kuester",
+      "description": "KWS SAAT SE & Co. KGaA",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0003-0596-5621"
+    },
+    {
+      "name": "Zbigniew Kawalec",
+      "description": "QZ Solutions",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0009-0003-5183-8065"
+    },
+    {
+      "name": "Anne Schucknecht",
+      "description": "OHB System AG",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0009-0007-4401-9730"
+    }
   ]
 }
