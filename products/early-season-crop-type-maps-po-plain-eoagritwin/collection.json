@@ -1,0 +1,156 @@
+{
+  "type": "Collection",
+  "id": "early-season-crop-type-maps-po-plain-eoagritwin",
+  "stac_version": "1.0.0",
+  "description": "Parcel-level crop-type maps of the Po Plain (Piedmont, Lombardy, Veneto and Emilia-Romagna, northern Italy), produced in season from Sentinel-2 Level-2A time series alone at three dates of each campaign (15 May, 15 July and 15 September) for the campaign years 2020 to 2025, delivered as 10 m Cloud Optimized GeoTIFFs. For each date two rasters are provided: the crop-type class (16 classes) and its calibrated confidence. Each field parcel carries one class; pixels outside the mapped parcels are no-data. The classifier, an ensemble of Random Forest and XGBoost models trained on Land Parcel Identification System declarations of 13 provinces (308,716 parcels), is applied without any cropping history to about 1.26 million field parcels. Aggregated to province and crop, the 15 September maps agree with the ISTAT crop statistics over 33 provinces (Lin's concordance 0.92, area bias -16 %). Produced by Universita Cattolica del Sacro Cuore within the ESA EOAgriTwin project.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Open Science Catalogue"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Products"
+    },
+    {
+      "rel": "related",
+      "href": "../../projects/eoagritwin/collection.json",
+      "type": "application/json",
+      "title": "Project: EOAgriTwin - Earth Observation based Digital Twin for Resilient Agriculture under Multiple Stressors"
+    },
+    {
+      "rel": "related",
+      "href": "../../eo-missions/sentinel-2/catalog.json",
+      "type": "application/json",
+      "title": "EO Mission: Sentinel-2"
+    },
+    {
+      "rel": "related",
+      "href": "../../variables/crop-type-masks/catalog.json",
+      "type": "application/json",
+      "title": "Variable: Crop Type Masks"
+    },
+    {
+      "rel": "related",
+      "href": "../../themes/land/catalog.json",
+      "type": "application/json",
+      "title": "Theme: Land"
+    },
+    {
+      "rel": "via",
+      "href": "https://opensciencedata.esa.int/products/early-season-crop-type-maps-po-plain-eoagritwin/collection",
+      "title": "Access"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/osc/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/themes/v1.0.0/schema.json"
+  ],
+  "created": "2026-12-16T15:11:47.236843Z",
+  "updated": "2026-12-16T15:11:47.236843Z",
+  "osc:project": "eoagritwin",
+  "osc:status": "ongoing",
+  "osc:region": "Northern Italy (Po Plain)",
+  "osc:type": "product",
+  "osc:missions": [
+    "sentinel-2"
+  ],
+  "osc:variables": [
+    "crop-type-masks"
+  ],
+  "themes": [
+    {
+      "scheme": "https://github.com/stac-extensions/osc#theme",
+      "concepts": [
+        {
+          "id": "land"
+        }
+      ]
+    }
+  ],
+  "title": "Early-season crop-type maps of the Po Plain (northern Italy) from Sentinel-2, 2020 to 2025",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          6.675,
+          43.731,
+          13.103,
+          46.686
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2019-10-01T00:00:00Z",
+          "2025-09-15T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Crop type",
+    "Early-season crop mapping",
+    "Sentinel-2",
+    "Cloud Optimized GeoTIFF",
+    "Po Plain",
+    "Italy"
+  ],
+  "providers": [
+    {
+      "name": "Michele Croci",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0001-7356-2774"
+    },
+    {
+      "name": "Manuele Ragazzi",
+      "roles": [
+        "producer"
+      ],
+      "url": "0009-0002-1214-3095"
+    },
+    {
+      "name": "Jamina Bondad",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0001-6936-0029"
+    },
+    {
+      "name": "Gohar Ghazaryan",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0003-4606-0140"
+    },
+    {
+      "name": "Claas Nendel",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0001-7608-9097"
+    },
+    {
+      "name": "Espen Volden",
+      "roles": [
+        "producer"
+      ],
+      "url": "0009-0004-5165-3199"
+    },
+    {
+      "name": "Stefano Amaducci",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0002-6184-9257"
+    }
+  ]
+}
