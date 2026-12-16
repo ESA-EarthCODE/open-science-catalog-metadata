@@ -31,6 +31,12 @@
       "href": "../../themes/atmosphere/catalog.json",
       "type": "application/json",
       "title": "Theme: Atmosphere"
+    },
+    {
+      "rel": "related",
+      "href": "../../workflows/harp/record.json",
+      "type": "application/json",
+      "title": "Workflow: HARP software"
     }
   ],
   "stac_extensions": [
