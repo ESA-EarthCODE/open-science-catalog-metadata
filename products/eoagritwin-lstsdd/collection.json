@@ -1,0 +1,166 @@
+{
+  "type": "Collection",
+  "id": "eoagritwin-lstsdd",
+  "stac_version": "1.0.0",
+  "description": "Annual crop-specific Land Surface Temperature Stress Degree Days (LSTSDDs; Schreier et al. 2026, in review) for maize, potato, sugar beet, winter rapeseed and winter wheat over Germany for the years 2017 to 2024, produced in the EOAgriTwin project. LSTSDDs quantify the cumulative heat exposure of a crop during its growing season: daily Sentinel-3 SLSTR land surface temperature is accumulated within crop-specific phenological phases derived from DWD phenological observations (DWD 2026) and restricted to the pixels of each crop according to the national crop type maps of Blickensdoerfer et al. (2022) and Schwieder et al. (2022). The product is provided as one Zarr data cube per crop (time x latitude x longitude, one layer per year) on a 0.01 degree grid (EPSG:4326), in degree Celsius days. Pixels without the respective crop are set to NaN.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Open Science Catalogue"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Products"
+    },
+    {
+      "rel": "related",
+      "href": "../../projects/eoagritwin/collection.json",
+      "type": "application/json",
+      "title": "Project: EOAgriTwin - Earth Observation based Digital Twin for Resilient Agriculture under Multiple Stressors"
+    },
+    {
+      "rel": "related",
+      "href": "../../eo-missions/sentinel-3/catalog.json",
+      "type": "application/json",
+      "title": "EO Mission: Sentinel-3"
+    },
+    {
+      "rel": "related",
+      "href": "../../variables/land-surface-temperature/catalog.json",
+      "type": "application/json",
+      "title": "Variable: Land Surface Temperature"
+    },
+    {
+      "rel": "related",
+      "href": "../../themes/land/catalog.json",
+      "type": "application/json",
+      "title": "Theme: Land"
+    },
+    {
+      "rel": "cite-as",
+      "href": "https://doi.org/10.83395/5ste-fz94"
+    },
+    {
+      "rel": "via",
+      "href": "https://opensciencedata.esa.int/products/eoagritwin-lstsdd/collection",
+      "title": "Access"
+    },
+    {
+      "rel": "item",
+      "href": "./eoagritwin-lstsdd-item.json",
+      "type": "application/json",
+      "title": "Zarr Store"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/osc/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/themes/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/cf/v0.2.0/schema.json"
+  ],
+  "created": "2026-12-16T14:39:01.379368Z",
+  "updated": "2026-12-16T14:39:01.379368Z",
+  "osc:project": "eoagritwin",
+  "osc:status": "ongoing",
+  "osc:region": "Germany",
+  "osc:type": "product",
+  "osc:missions": [
+    "sentinel-3"
+  ],
+  "osc:variables": [
+    "land-surface-temperature"
+  ],
+  "themes": [
+    {
+      "scheme": "https://github.com/stac-extensions/osc#theme",
+      "concepts": [
+        {
+          "id": "land"
+        }
+      ]
+    }
+  ],
+  "sci:doi": "10.83395/5ste-fz94",
+  "cf:parameter": [
+    {
+      "name": "surface_temperature"
+    }
+  ],
+  "title": "Crop-specific Land Surface Temperature Stress Degree Days for Germany (Sentinel-3 SLSTR)",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          5.86,
+          47.27,
+          15.05,
+          55.06
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2017-01-01T00:00:00Z",
+          "2024-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Heat stress",
+    "Stress Degree Days",
+    "Land Surface Temperature",
+    "Crop specific",
+    "Agriculture"
+  ],
+  "providers": [
+    {
+      "name": "Jonas Schreier",
+      "roles": [
+        "producer"
+      ],
+      "url": "0009-0008-9612-3756"
+    },
+    {
+      "name": "Claas Nendel",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0001-7608-9097"
+    },
+    {
+      "name": "Jamina Bondad",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0001-6936-0029"
+    },
+    {
+      "name": "Maximilian Schwarz",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0001-8059-5697"
+    },
+    {
+      "name": "Espen Volden",
+      "roles": [
+        "producer"
+      ],
+      "url": "0009-0004-5165-3199"
+    },
+    {
+      "name": "Gohar Ghazaryan",
+      "roles": [
+        "producer"
+      ],
+      "url": "0000-0003-4606-0140"
+    }
+  ]
+}

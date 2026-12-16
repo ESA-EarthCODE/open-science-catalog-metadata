@@ -1,0 +1,336 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [],
+  "id": "eoagritwin-lstsdd-item",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          15.045,
+          47.275
+        ],
+        [
+          15.045,
+          55.055
+        ],
+        [
+          5.865,
+          55.055
+        ],
+        [
+          5.865,
+          47.275
+        ],
+        [
+          15.045,
+          47.275
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    5.865,
+    47.275,
+    15.045,
+    55.055
+  ],
+  "properties": {
+    "license": "cc-by-4.0",
+    "description": "",
+    "start_datetime": "2017-01-01T00:00:00Z",
+    "end_datetime": "2024-01-01T00:00:00Z",
+    "datetime": "2017-01-01T00:00:00Z"
+  },
+  "links": [
+    {
+      "rel": "collection",
+      "href": "./collection.json",
+      "type": "application/json",
+      "title": "Crop-specific Land Surface Temperature Stress Degree Days for Germany (Sentinel-3 SLSTR)"
+    },
+    {
+      "rel": "parent",
+      "href": "./collection.json",
+      "type": "application/json",
+      "title": "Crop-specific Land Surface Temperature Stress Degree Days for Germany (Sentinel-3 SLSTR)"
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "https://s3.waw4-1.cloudferro.com/EarthCODE/OSCAssets/eoagritwin/LSTSDDs_Germany.zarr/",
+      "type": "application/vnd+zarr",
+      "title": "Crop Specific LSTSDDs Germany",
+      "created": "2026-11-09T14:48:17Z",
+      "cube:dimensions": {
+        "time": {
+          "extent": [
+            "2017-01-01T00:00:00Z",
+            "2024-01-01T00:00:00Z"
+          ],
+          "type": "temporal"
+        },
+        "x": {
+          "axis": "x",
+          "extent": [
+            5.865,
+            15.045
+          ],
+          "description": "longitude",
+          "reference_system": {
+            "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+            "type": "GeographicCRS",
+            "name": "WGS 84",
+            "datum": {
+              "type": "GeodeticReferenceFrame",
+              "name": "World Geodetic System 1984",
+              "ellipsoid": {
+                "name": "WGS 84",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257223563
+              }
+            },
+            "coordinate_system": {
+              "subtype": "ellipsoidal",
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "abbreviation": "Lat",
+                  "direction": "north",
+                  "unit": "degree"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "abbreviation": "Lon",
+                  "direction": "east",
+                  "unit": "degree"
+                }
+              ]
+            },
+            "id": {
+              "authority": "EPSG",
+              "code": 4326
+            }
+          },
+          "type": "spatial"
+        },
+        "y": {
+          "axis": "y",
+          "extent": [
+            47.275,
+            55.055
+          ],
+          "description": "latitude",
+          "reference_system": {
+            "$schema": "https://proj.org/schemas/v0.7/projjson.schema.json",
+            "type": "GeographicCRS",
+            "name": "WGS 84",
+            "datum": {
+              "type": "GeodeticReferenceFrame",
+              "name": "World Geodetic System 1984",
+              "ellipsoid": {
+                "name": "WGS 84",
+                "semi_major_axis": 6378137,
+                "inverse_flattening": 298.257223563
+              }
+            },
+            "coordinate_system": {
+              "subtype": "ellipsoidal",
+              "axis": [
+                {
+                  "name": "Geodetic latitude",
+                  "abbreviation": "Lat",
+                  "direction": "north",
+                  "unit": "degree"
+                },
+                {
+                  "name": "Geodetic longitude",
+                  "abbreviation": "Lon",
+                  "direction": "east",
+                  "unit": "degree"
+                }
+              ]
+            },
+            "id": {
+              "authority": "EPSG",
+              "code": 4326
+            }
+          },
+          "type": "spatial"
+        }
+      },
+      "cube:variables": {
+        "lstsdd_maize": {
+          "type": "data",
+          "description": "Cumulative crop-specific land surface temperature stress degree days for maize",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "degC day",
+          "attrs": {
+            "long_name": "Cumulative crop-specific land surface temperature stress degree days for maize",
+            "units": "degC day",
+            "cell_methods": "time: sum",
+            "comment": "Annual cumulative heat exposure for maize, derived from Sentinel-3 SLSTR land surface temperature, restricted to the crop-specific growing periods given by DWD phenological phase data and to maize pixels given by the national crop type maps. NaN = no maize pixel or no data."
+          },
+          "shape": [
+            8,
+            779,
+            919
+          ],
+          "chunks": [
+            8,
+            779,
+            919
+          ]
+        },
+        "lstsdd_potato": {
+          "type": "data",
+          "description": "Cumulative crop-specific land surface temperature stress degree days for potato",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "degC day",
+          "attrs": {
+            "long_name": "Cumulative crop-specific land surface temperature stress degree days for potato",
+            "units": "degC day",
+            "cell_methods": "time: sum",
+            "comment": "Annual cumulative heat exposure for potato, derived from Sentinel-3 SLSTR land surface temperature, restricted to the crop-specific growing periods given by DWD phenological phase data and to potato pixels given by the national crop type maps. NaN = no potato pixel or no data."
+          },
+          "shape": [
+            8,
+            779,
+            919
+          ],
+          "chunks": [
+            8,
+            779,
+            919
+          ]
+        },
+        "lstsdd_sugarbeet": {
+          "type": "data",
+          "description": "Cumulative crop-specific land surface temperature stress degree days for sugar beet",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "degC day",
+          "attrs": {
+            "long_name": "Cumulative crop-specific land surface temperature stress degree days for sugar beet",
+            "units": "degC day",
+            "cell_methods": "time: sum",
+            "comment": "Annual cumulative heat exposure for sugar beet, derived from Sentinel-3 SLSTR land surface temperature, restricted to the crop-specific growing periods given by DWD phenological phase data and to sugar beet pixels given by the national crop type maps. NaN = no sugar beet pixel or no data."
+          },
+          "shape": [
+            8,
+            779,
+            919
+          ],
+          "chunks": [
+            8,
+            779,
+            919
+          ]
+        },
+        "lstsdd_winter_rapeseed": {
+          "type": "data",
+          "description": "Cumulative crop-specific land surface temperature stress degree days for winter rapeseed",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "degC day",
+          "attrs": {
+            "long_name": "Cumulative crop-specific land surface temperature stress degree days for winter rapeseed",
+            "units": "degC day",
+            "cell_methods": "time: sum",
+            "comment": "Annual cumulative heat exposure for winter rapeseed, derived from Sentinel-3 SLSTR land surface temperature, restricted to the crop-specific growing periods given by DWD phenological phase data and to winter rapeseed pixels given by the national crop type maps. NaN = no winter rapeseed pixel or no data."
+          },
+          "shape": [
+            8,
+            779,
+            919
+          ],
+          "chunks": [
+            8,
+            779,
+            919
+          ]
+        },
+        "lstsdd_winter_wheat": {
+          "type": "data",
+          "description": "Cumulative crop-specific land surface temperature stress degree days for winter wheat",
+          "dimensions": [
+            "time",
+            "y",
+            "x"
+          ],
+          "unit": "degC day",
+          "attrs": {
+            "long_name": "Cumulative crop-specific land surface temperature stress degree days for winter wheat",
+            "units": "degC day",
+            "cell_methods": "time: sum",
+            "comment": "Annual cumulative heat exposure for winter wheat, derived from Sentinel-3 SLSTR land surface temperature, restricted to the crop-specific growing periods given by DWD phenological phase data and to winter wheat pixels given by the national crop type maps. NaN = no winter wheat pixel or no data."
+          },
+          "shape": [
+            8,
+            779,
+            919
+          ],
+          "chunks": [
+            8,
+            779,
+            919
+          ]
+        },
+        "spatial_ref": {
+          "type": "auxiliary",
+          "dimensions": [],
+          "attrs": {
+            "crs_wkt": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]",
+            "semi_major_axis": 6378137.0,
+            "semi_minor_axis": 6356752.314245179,
+            "inverse_flattening": 298.257223563,
+            "reference_ellipsoid_name": "WGS 84",
+            "longitude_of_prime_meridian": 0.0,
+            "prime_meridian_name": "Greenwich",
+            "geographic_crs_name": "WGS 84",
+            "horizontal_datum_name": "World Geodetic System 1984",
+            "grid_mapping_name": "latitude_longitude",
+            "spatial_ref": "GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AXIS[\"Latitude\",NORTH],AXIS[\"Longitude\",EAST],AUTHORITY[\"EPSG\",\"4326\"]]"
+          },
+          "shape": []
+        },
+        "time_bnds": {
+          "type": "data",
+          "dimensions": [
+            "time",
+            "bnds"
+          ],
+          "attrs": {},
+          "shape": [
+            8,
+            2
+          ],
+          "chunks": [
+            8,
+            2
+          ]
+        }
+      },
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "eoagritwin-lstsdd",
+  "title": "Zarr Store"
+}

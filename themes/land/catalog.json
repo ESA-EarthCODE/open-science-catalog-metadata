@@ -395,31 +395,31 @@
     {
       "rel": "child",
       "href": "../../products/eo4flood-snow/collection.json",
-      "type": "application/json", 
+      "type": "application/json",
       "title": "EO4FLOOD Snow Products"
     },
     {
       "rel": "child",
       "href": "../../products/eo4flood-sm/collection.json",
-      "type": "application/json", 
+      "type": "application/json",
       "title": "EO4FLOOD Soil Moisture Products"
     },
     {
       "rel": "child",
       "href": "../../products/eo4flood-sri/collection.json",
-      "type": "application/json", 
+      "type": "application/json",
       "title": "EO4FLOOD Surface Reflectance Index Products"
-    }, 
+    },
     {
       "rel": "child",
       "href": "../../products/eo4flood-water-level/collection.json",
-      "type": "application/json", 
+      "type": "application/json",
       "title": "EO4FLOOD Water Level Products"
     },
     {
       "rel": "child",
       "href": "../../products/eo4flood-river-width/collection.json",
-      "type": "application/json", 
+      "type": "application/json",
       "title": "EO4FLOOD River Width Products"
     },
     {
@@ -535,6 +535,12 @@
       "href": "../../products/sen4amazonas-regional-above-ground-biomass/collection.json",
       "type": "application/json",
       "title": "Above-Ground Biomass Density in the Brazilian Amazon"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/eoagritwin-lstsdd/collection.json",
+      "type": "application/json",
+      "title": "Crop-specific Land Surface Temperature Stress Degree Days for Germany (Sentinel-3 SLSTR)"
     }
   ],
   "updated": "2024-08-27T17:27:42.200831Z",
