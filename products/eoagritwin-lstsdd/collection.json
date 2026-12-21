@@ -1,4 +1,7 @@
 {
+  "sci:publications": [
+    {"doi": "10.83395/bdaq-5v63"}
+  ],
   "type": "Collection",
   "id": "eoagritwin-lstsdd",
   "stac_version": "1.0.0",

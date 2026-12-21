@@ -1,4 +1,8 @@
 {
+  "sci:publications": [
+    {"doi": "10.83395/8zrn-ch62"}
+  ],
+  "sci:doi": "10.83395/ryve-7f18",
   "type": "Collection",
   "id": "early-season-crop-type-maps-po-plain-eoagritwin",
   "stac_version": "1.0.0",
@@ -48,7 +52,8 @@
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/osc/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/themes/v1.0.0/schema.json"
+    "https://stac-extensions.github.io/themes/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
   ],
   "created": "2026-12-16T15:11:47.236843Z",
   "updated": "2026-12-16T15:11:47.236843Z",
