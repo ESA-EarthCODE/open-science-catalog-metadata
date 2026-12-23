@@ -150,7 +150,7 @@
     },
     {
       "rel": "visualisation",
-      "href": "https://esa-earthcode.github.io/polar-science-cluster-dashboard/",
+      "href": "https://esa-earthcode.github.io/earthcode-dashboard/explore/?indicator=antarctica_cube&x=-59.9192&y=-86.5101&z=4.8073&datetime=2023-03-01&template=expert",
       "type": "text/html",
       "title": "Visualization"
     },

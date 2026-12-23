@@ -126,7 +126,7 @@
     },
     {
       "rel": "visualisation",
-      "href": "https://sunnydean.github.io/ocean_cubes_vis/",
+      "href": "https://esa-earthcode.github.io/earthcode-dashboard/explore/?indicator=ocean_cube&x=8.6538&y=36.2633&z=4.5769&datetime=2023-03-01&template=expert",
       "type": "text/html",
       "title": "Explore Data"
     }
