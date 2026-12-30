@@ -552,7 +552,7 @@
     {
       "rel": "child",
       "href": "../../products/eo4flood-water-level/collection.json",
-      "type": "application/json", 
+      "type": "application/json",
       "title": "EO4FLOOD Water Level Products"
     },
     {
@@ -568,7 +568,7 @@
       "title": "Global Cumulative Hazard Indexes (CHIs)"
     },
     {
-       "rel": "child",
+      "rel": "child",
       "href": "../../products/bicep-database/collection.json",
       "type": "application/json",
       "title": "Biological pump and carbon exchange processes (Bicep) database"
@@ -632,6 +632,12 @@
       "href": "../../products/so-simba-mms-of-sea-ice-thickness-and-sea-ice-volume/collection.json",
       "type": "application/json",
       "title": "SO-SIMBA Merged Multi Sensor of Sea Ice Thickness and Sea Ice Volume (Antarctic sea ice)"
+    },
+    {
+      "rel": "child",
+      "href": "../../products/eoagritwin-lstsdd/collection.json",
+      "type": "application/json",
+      "title": "Crop-specific Land Surface Temperature Stress Degree Days for Germany (Sentinel-3 SLSTR)"
     }
   ],
   "updated": "2024-08-27T17:27:42.174831Z",

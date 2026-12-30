@@ -1,0 +1,200 @@
+{
+  "sci:publications": [
+    {"doi": "10.83395/e38p-gc80"}
+  ],
+  "sci:doi": "10.83395/hz5d-8142",
+  "type": "Collection",
+  "id": "eoagritwin-agricultural-field-borders",
+  "stac_version": "1.0.0",
+  "description": "This dataset contains the vector GeoParquet product for delineated field boundaries for Germany (Poetzschner et al., 2026, in preparation) for the years 2018 through 2025. The dataset was created from 10 m Sentinel-2 time series processed via a 3D Vision Transformer model. Model training, post-processing optimization, and validation leverage the full population of farmer declarations in the European Union's Integrated Administration and Control System (IACS). The dataset comprises 8.3–9.3 million fields per year, providing a consistent foundation for national-scale agricultural system analyses in the EOAgriTwin project.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Open Science Catalogue"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Products"
+    },
+    {
+      "rel": "related",
+      "href": "../../projects/eoagritwin/collection.json",
+      "type": "application/json",
+      "title": "Project: EOAgriTwin - Earth Observation based Digital Twin for Resilient Agriculture under Multiple Stressors"
+    },
+    {
+      "rel": "related",
+      "href": "../../eo-missions/sentinel-2/catalog.json",
+      "type": "application/json",
+      "title": "EO Mission: Sentinel-2"
+    },
+    {
+      "rel": "related",
+      "href": "../../variables/agriculture-mask/catalog.json",
+      "type": "application/json",
+      "title": "Variable: Agriculture Mask"
+    },
+    {
+      "rel": "related",
+      "href": "../../themes/land/catalog.json",
+      "type": "application/json",
+      "title": "Theme: Land"
+    },
+    {
+      "rel": "via",
+      "href": "https://opensciencedata.esa.int/products/eoagritwin-agricultural-field-borders/collection",
+      "title": "Access"
+    },
+    {
+      "rel": "item",
+      "href": "./boundaries-2018.json",
+      "type": "application/json",
+      "title": "Crop boundaries 2018"
+    },
+    {
+      "rel": "item",
+      "href": "./boundaries-2019.json",
+      "type": "application/json",
+      "title": "Crop boundaries 2019"
+    },
+    {
+      "rel": "item",
+      "href": "./boundaries-2020.json",
+      "type": "application/json",
+      "title": "Crop boundaries 2020"
+    },
+    {
+      "rel": "item",
+      "href": "./boundaries-2021.json",
+      "type": "application/json",
+      "title": "Crop boundaries 2021"
+    },
+    {
+      "rel": "item",
+      "href": "./boundaries-2022.json",
+      "type": "application/json",
+      "title": "Crop boundaries 2022"
+    },
+    {
+      "rel": "item",
+      "href": "./boundaries-2023.json",
+      "type": "application/json",
+      "title": "Crop boundaries 2023"
+    },
+    {
+      "rel": "item",
+      "href": "./boundaries-2024.json",
+      "type": "application/json",
+      "title": "Crop boundaries 2024"
+    },
+    {
+      "rel": "item",
+      "href": "./boundaries-2025.json",
+      "type": "application/json",
+      "title": "Crop boundaries 2025"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/osc/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/themes/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
+  ],
+  "created": "2026-12-16T15:12:07.281529Z",
+  "updated": "2026-12-16T15:12:07.281529Z",
+  "osc:project": "eoagritwin",
+  "osc:status": "ongoing",
+  "osc:region": "Germany",
+  "osc:type": "product",
+  "osc:missions": [
+    "sentinel-2"
+  ],
+  "osc:variables": [
+    "agriculture-mask"
+  ],
+  "themes": [
+    {
+      "scheme": "https://github.com/stac-extensions/osc#theme",
+      "concepts": [
+        {
+          "id": "land"
+        }
+      ]
+    }
+  ],
+  "title": "Agricultural Field Boundaries for Germany ",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          5.8662,
+          47.2707,
+          15.0418,
+          55.0565
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2018-01-01T00:00:00Z",
+          "2025-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Agricultural Fields",
+    "Field Delineation",
+    "Sentinel-2",
+    "Germany"
+  ],
+  "providers": [
+    {
+      "name": "Florian Pötzschner",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0001-9712-7160"
+    },
+    {
+      "name": "Gideon Okpoti Tetteh",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0001-5430-5967"
+    },
+    {
+      "name": "Marcel Schwieder",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0003-2103-8828"
+    },
+    {
+      "name": "Patrick Hostert",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0002-5730-5484"
+    },
+    {
+      "name": "Gohar Ghazaryan",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0003-4606-0140"
+    },
+    {
+      "name": "Philippe Rufin",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://orcid.org/0000-0001-8919-1058"
+    }
+  ]
+}
